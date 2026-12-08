@@ -712,6 +712,7 @@
 - [ONTO Wallet](https://t.me/ONTOWallet) — ONTO is a DID-based gateway for a seamless Web3 experience ,allowing you to manage your assets.
 - [Top-Wallets](https://complex-soft.com/top_wallets.html) — Multiple wallets cryptocurrency for Windows
 - [Trust Wallet](https://trustwallet.com) — The most trusted & secure crypto wallet
+- [IMBA Wallet](https://t.me/imbawallet_bot) — Multi-chain crypto wallet (USDT TRC-20/TON, TON, BTC) with instant virtual Visa/Mastercard cards (Apple Pay, Google Pay, 3-D Secure), 150+ country travel eSIMs, and 20,000+ digital gift cards.
 
 ## Social
 
