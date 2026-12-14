@@ -418,6 +418,7 @@
 
 ## Tools
 
+- [Playgram • Mini App Store](https://t.me/PlaygramStoreBot) — Discover & launch the best Telegram Mini Apps and Bots instantly. No downloads required. ⚡
 - [UpFin Trading Bot](https://t.me/UpFinChannel) — Your trading AI-assistant — up to 25% weekly profit 💰
 - [LFG AI Market](https://t.me/ruhunt) — The first and only marketplace of turnkey AI solutions in Telegram. Pay in TON.
 - [TonTradingBot](https://t.me/tontrade) — 🤖 The Premier Sniper and Trading Bot on Ton Blockchain 🚀  Supports Multiple Languages!
