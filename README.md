@@ -16,7 +16,7 @@
 
 ## Contents
 
-- [Games](#games) (275)
+- [Games](#games) (276)
 - [Finance](#finance) (107)
 - [Tools](#tools) (150)
 - [NFT](#nft) (99)
@@ -305,6 +305,8 @@
 - [Spica 🚀](https://t.me/SpicaFund) — Level Up with Spica Energy Kits, Earn Points and Join Launchpads!
 - [JackDaw Flip](https://t.me/JackdawFlipbot) — JackDaw Flip: An innovative platform for social interaction and income. Join us now!
 - [Classic Multiplayer](https://classic.ton-game.com) — Have fun with friends
+
+- [Flying Tesla](https://t.me/FlyingTeslaGameBot) — Flip, dodge spikes and bombs, hit nitro and stick the landing to earn $FT. Play free in Telegram with 5 Tesla cars, level up, repair, invite friends and race in FT Rush.
 
 ## Finance
 
