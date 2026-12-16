@@ -8,11 +8,25 @@
   [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
   [![Browse on tg.app](https://img.shields.io/badge/Browse%20on-tg.app-0167FE?style=flat&logoColor=white)](https://tg.app)
   [![Submit your app](https://img.shields.io/badge/Submit%20your%20app-tg.app-0167FE?style=flat&logoColor=white)](https://tg.app)
+  [![New this week](https://img.shields.io/badge/New%20this%20week-tg.app-0167FE?style=flat)](https://tg.app/new/)
 </div>
 
 ---
 
 > **[tg.app](https://tg.app)** is the leading discovery platform for Telegram Mini Apps. Browse ratings, reviews, and categories — or submit your own app to reach thousands of Telegram users.
+
+## On tg.app
+
+These pages stay current with the live catalog:
+
+- [New Mini Apps this week](https://tg.app/new/)
+- [Leaderboard: MAU, growth, and upvotes](https://tg.app/leaderboard/)
+- [How rankings work](https://tg.app/leaderboard/methodology/)
+- [Rankings API](https://tg.app/api/v1/rankings/)
+- [Bots](https://tg.app/bots/)
+- [NFT](https://tg.app/category/nft/)
+- [Staking](https://tg.app/category/staking/)
+- [Wallets](https://tg.app/category/wallets/)
 
 ## Contents
 
@@ -792,9 +806,12 @@ Found a Mini App that's missing? Contributions are welcome!
 
 **[tg.app](https://tg.app)** is the #1 discovery platform for Telegram Mini Apps. It features:
 
-- Ratings & user reviews for every app
+- Ratings and user reviews for every app
 - Editor's Choice picks and verified badges
-- Category browsing across Games, Finance, NFT, Tools, Wallets, and more
+- [New Mini Apps this week](https://tg.app/new/)
+- [Leaderboard](https://tg.app/leaderboard/) (MAU, growth, organic upvotes) and [methodology](https://tg.app/leaderboard/methodology/)
+- [Public rankings API](https://tg.app/api/v1/rankings/)
+- Category hubs: [NFT](https://tg.app/category/nft/), [Staking](https://tg.app/category/staking/), [Wallets](https://tg.app/category/wallets/), [Bots](https://tg.app/bots/)
 - App submission for developers
 
 If you build Telegram Mini Apps, **[list your app on tg.app](https://tg.app)** to reach thousands of users.
